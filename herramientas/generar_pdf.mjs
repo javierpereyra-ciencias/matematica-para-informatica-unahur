@@ -39,7 +39,7 @@ async function pdf(navegador, ruta) {
     li,tr,blockquote,img{break-inside:avoid} table:not(:has(tr:nth-child(12))){break-inside:avoid}
     details>:last-child,article>:last-child{margin-bottom:0 !important}
     h2,h3,h4,h3+p,summary,.paso,p:has(+ p > img),p:has(+ table),p:has(+ .paso){break-after:avoid} p{break-inside:avoid}
-    .markdown-body img{display:block;margin:6px 0;max-height:30mm} .markdown-body td,.markdown-body th{padding:3px 9px}
+    .markdown-body img{display:block;margin:6px 0;max-height:30mm} .markdown-body img[alt^="Diagrama"]{width:auto;max-height:46mm} .markdown-body td,.markdown-body th{padding:3px 9px}
     .markdown-body .katex{font-size:1.08em} .markdown-body p{margin-bottom:9px} .markdown-body hr{height:1px;margin:16px 0}`;
   const aviso = '<p><em>Matemática para Informática 1 · UNAHUR.</em></p>';
   let html = aHtml(path.join(carpeta, 'README.md'), { abierto: true, extra });
@@ -47,6 +47,7 @@ async function pdf(navegador, ruta) {
   html = html.replace(/<p><a href="[./]*README\.md">[\s\S]*?<\/p>/, '')
     .replace(' Intentá resolver cada ejercicio antes de abrir la solución.', '')
     .replaceAll('Ver solución', 'Solución')
+    .replaceAll('href="../', 'href="https://github.com/javierpereyra-ciencias/matematica-para-informatica-unahur/blob/main/')
     .replace(/<p>(F[₁-₉] (?:(?!<\/p>)[\s\S])*:<\/p>)/g, '<p class="paso">$1')
     .replace('</h1>', `</h1>${aviso}`)
     .replace('</head>', `<title>Matemática para Informática 1 · ${titulo}</title></head>`);

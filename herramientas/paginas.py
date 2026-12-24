@@ -9,8 +9,9 @@ actual = None
 
 
 def M(t):
-    """$…$ pasa a la forma de fórmula que usa GitHub. Adentro se puede escribir ·, ~, ∀ y ∃ directamente."""
-    signos = {'·': r' \cdot ', '~': NO, '∀': r'\forall ', '∃': r'\exists '}
+    """$…$ pasa a la forma de fórmula que usa GitHub. Adentro se pueden escribir los signos de la lista directamente."""
+    signos = {'·': r' \cdot ', '~': NO, '∀': r'\forall ', '∃': r'\exists ', '∪': r' \cup ', '∩': r' \cap ', '−': '-', '∈': r' \in ',
+              '∉': r' \notin ', '⊆': r' \subseteq ', '∅': r'\varnothing ', '≤': r' \le ', '≥': r' \ge '}
     t = re.sub(r'(\d+)\{,\}(\d+)', r'\\text{\1,\2}', t)      # como texto: si no, GitHub separa la coma decimal
     return re.sub(r'\$([^$]+)\$', lambda g: '$`' + ''.join(signos.get(c, c) for c in g[1]) + '`$', t)
 

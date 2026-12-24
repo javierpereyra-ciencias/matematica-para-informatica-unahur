@@ -1,6 +1,6 @@
 # Matemática para Informática 1 · ejercicios resueltos
 
-Ejercicios de lógica, divisibilidad y cuantificadores de Matemática para Informática 1, de la Universidad Nacional de Hurlingham (UNAHUR), resueltos paso a paso.
+Ejercicios de lógica, divisibilidad, cuantificadores y conjuntos de Matemática para Informática 1, de la Universidad Nacional de Hurlingham (UNAHUR), resueltos paso a paso.
 
 Cada solución está plegada, para que intentes el ejercicio antes de verla.
 
@@ -14,7 +14,7 @@ Cada solución está plegada, para que intentes el ejercicio antes de verla.
 | **2** | **Razonamientos deductivos:** reglas de inferencia y contraejemplos | 4 | **[Ver](tema-2/README.md) · [PDF](tema-2/tema-2.pdf)** |
 | **3** | **Divisibilidad entera:** cociente y resto, demostraciones y MCD | 12 | **[Ver](tema-3/README.md) · [PDF](tema-3/tema-3.pdf)** |
 | **4** | **Funciones proposicionales y cuantificadores:** pasar a símbolos, negar y decidir si es V o F | 5 | **[Ver](tema-4/README.md) · [PDF](tema-4/tema-4.pdf)** |
-| 5 | Conjuntos | 21 | En preparación |
+| **5** | **Conjuntos:** operaciones, diagramas de Venn, demostraciones y problemas | 21 | **[Ver](tema-5/README.md) · [PDF](tema-5/tema-5.pdf)** |
 
 ## Cómo usarlo
 
@@ -26,7 +26,7 @@ Cada solución está plegada, para que intentes el ejercicio antes de verla.
 
 Los temas 1 y 2 siguen la guía GTP1, y los temas 3 a 5, la guía GTP2, las dos del segundo cuatrimestre de 2025. La numeración de los temas es de este repositorio; dentro de cada uno se respeta el número de ejercicio de la guía. Las consignas están reformuladas y acá no se publican las guías ni los apuntes: pedilos en la materia.
 
-Un programa controla las tablas de verdad, cada paso de las simplificaciones y de las demostraciones lógicas, y las cuentas de divisibilidad. Está en la carpeta [`herramientas`](herramientas).
+Un programa controla las tablas de verdad, cada paso de las simplificaciones y de las demostraciones lógicas, las cuentas de divisibilidad y las operaciones con conjuntos. Está en la carpeta [`herramientas`](herramientas).
 
 ## ¿Encontraste un error?
 
