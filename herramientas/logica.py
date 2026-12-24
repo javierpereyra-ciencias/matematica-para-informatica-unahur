@@ -66,7 +66,7 @@ def _escribir(f, signos, no, abre, cierra):
     return e(f, None)
 
 
-NO = r'{\sim}'      # las llaves evitan que quede separado como si fuera una relación
+NO = r'\text{∼}'      # como texto: si va como símbolo, GitHub le deja demasiado espacio a los costados
 
 
 def uni(f): return _escribir(arbol(f), UNI, '∼', '([', ')]')
