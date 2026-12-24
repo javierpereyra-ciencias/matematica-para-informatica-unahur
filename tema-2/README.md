@@ -117,51 +117,89 @@ En las siete tablas la última columna es toda V. Son tautologías: **las siete 
 
 ### Ejercicio 2.2
 
-Probá la validez de estos razonamientos.
+Probá la validez de estos razonamientos. El signo ∴ se lee «por lo tanto» y marca la conclusión.
 
 **a)**
 
-$`\begin{array}{l}p \land q \\ p \land q \to r \\ r \to s \\ \hline \therefore\ s\end{array}`$
+$`p \land q`$<br>
+$`p \land q \to r`$<br>
+$`r \to s`$<br>
+**∴** $`s`$
 
 **b)**
 
-$`\begin{array}{l}g \lor (h \to y) \\ \neg g \land \neg y \\ \hline \therefore\ \neg h\end{array}`$
+$`g \lor (h \to y)`$<br>
+$`\neg g \land \neg y`$<br>
+**∴** $`\neg h`$
 
 **c)**
 
-$`\begin{array}{l}m \to \neg p \\ \neg p \to n \\ m \\ \hline \therefore\ \neg \neg n\end{array}`$
+$`m \to \neg p`$<br>
+$`\neg p \to n`$<br>
+$`m`$<br>
+**∴** $`\neg \neg n`$
 
 **d)**
 
-$`\begin{array}{l}b \land c \\ b \to d \\ \hline \therefore\ b \land d\end{array}`$
+$`b \land c`$<br>
+$`b \to d`$<br>
+**∴** $`b \land d`$
 
 **e)**
 
-$`\begin{array}{l}(p \to q) \lor s \\ (p \to q) \to r \\ \neg s \land t \\ r \lor p \to w \\ \hline \therefore\ w \land t\end{array}`$
+$`(p \to q) \lor s`$<br>
+$`(p \to q) \to r`$<br>
+$`\neg s \land t`$<br>
+$`r \lor p \to w`$<br>
+**∴** $`w \land t`$
 
 **f)**
 
-$`\begin{array}{l}p \land q \\ \neg \neg q \to r \\ s \to \neg r \\ \neg s \lor w \to t \\ \hline \therefore\ o \lor t\end{array}`$
+$`p \land q`$<br>
+$`\neg \neg q \to r`$<br>
+$`s \to \neg r`$<br>
+$`\neg s \lor w \to t`$<br>
+**∴** $`o \lor t`$
 
 **g)**
 
-$`\begin{array}{l}p \land q \\ r \to \neg q \\ r \lor t \\ \neg s \to \neg t \\ \hline \therefore\ s\end{array}`$
+$`p \land q`$<br>
+$`r \to \neg q`$<br>
+$`r \lor t`$<br>
+$`\neg s \to \neg t`$<br>
+**∴** $`s`$
 
 **h)**
 
-$`\begin{array}{l}h \land w \\ \neg q \to \neg p \\ \neg (r \lor t) \lor s \\ (p \to q) \to r \\ \hline \therefore\ s \land h\end{array}`$
+$`h \land w`$<br>
+$`\neg q \to \neg p`$<br>
+$`\neg (r \lor t) \lor s`$<br>
+$`(p \to q) \to r`$<br>
+**∴** $`s \land h`$
 
 **i)**
 
-$`\begin{array}{l}q \leftrightarrow s \\ p \lor t \\ t \lor w \to h \\ p \to \neg (q \to s) \\ \hline \therefore\ t \land h\end{array}`$
+$`q \leftrightarrow s`$<br>
+$`p \lor t`$<br>
+$`t \lor w \to h`$<br>
+$`p \to \neg (q \to s)`$<br>
+**∴** $`t \land h`$
 
 **j)**
 
-$`\begin{array}{l}p \to q \\ q \to r \\ s \to \neg r \\ p \\ \hline \therefore\ \neg s\end{array}`$
+$`p \to q`$<br>
+$`q \to r`$<br>
+$`s \to \neg r`$<br>
+$`p`$<br>
+**∴** $`\neg s`$
 
 **k)**
 
-$`\begin{array}{l}\neg p \lor q \to r \\ r \to s \lor t \\ \neg s \land \neg u \\ \neg u \to \neg t \\ \hline \therefore\ p\end{array}`$
+$`\neg p \lor q \to r`$<br>
+$`r \to s \lor t`$<br>
+$`\neg s \land \neg u`$<br>
+$`\neg u \to \neg t`$<br>
+**∴** $`p`$
 
 <details>
 <summary><b>Ver solución</b></summary>
@@ -412,15 +450,21 @@ Estos razonamientos **no** son válidos. Da un contraejemplo de cada uno: un cas
 
 **a)**
 
-$`\begin{array}{l}p \to q \\ q \\ \hline \therefore\ p\end{array}`$
+$`p \to q`$<br>
+$`q`$<br>
+**∴** $`p`$
 
 **b)**
 
-$`\begin{array}{l}p \to q \\ \neg p \\ \hline \therefore\ q\end{array}`$
+$`p \to q`$<br>
+$`\neg p`$<br>
+**∴** $`q`$
 
 **c)**
 
-$`\begin{array}{l}p \lor q \\ p \\ \hline \therefore\ \neg q\end{array}`$
+$`p \lor q`$<br>
+$`p`$<br>
+**∴** $`\neg q`$
 
 <details>
 <summary><b>Ver solución</b></summary>

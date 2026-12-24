@@ -144,9 +144,8 @@ def deduccion(premisas, conclusion, *pasos):
 
 
 def planteo(premisas, conclusion):
-    """Premisas en renglones y la conclusión debajo de la línea."""
-    return ('$`\\begin{array}{l}' + r' \\ '.join(_escribir(arbol(p), TEX, r'\neg ', '([', ')]') for p in premisas)
-            + r' \\ \hline ' + r'\therefore\ ' + _escribir(arbol(conclusion), TEX, r'\neg ', '([', ')]') + '\\end{array}`$')
+    """Una premisa por renglón y, al final, la conclusión."""
+    return '<br>\n'.join([tex(q, 99) for q in premisas] + [f'**∴** {tex(conclusion, 99)}'])
 
 
 def circuito(f, archivo):

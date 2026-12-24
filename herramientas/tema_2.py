@@ -56,7 +56,7 @@ P = {
     'j': (['p>q', 'q>r', 's>~r', 'p'], '~s', [('p>r', SH, (1, 2)), ('r', MP, (5, 4)), ('~~r', IN, (6,)), ('~s', MT, (3, 7))], ''),
     'k': (['(~p|q)>r', 'r>s|t', '~s&~u', '~u>~t'], 'p', [('~s', SI, (3,)), ('~u', SI, (3,)), ('~t', MP, (4, 6)), ('~s&~t', CO, (5, 7)), ('~(s|t)', DM, (8,)), ('~r', MT, (2, 9)), ('~(~p|q)', MT, (1, 10)), ('~~p&~q', DM, (11,)), ('~~p', SI, (12,)), ('p', IN, (13,))], ''),
 }
-ex('2.2', 'Probá la validez de estos razonamientos.\n\n' + '\n\n'.join(f'**{k})**\n\n{planteo(x[0], x[1])}' for k, x in P.items()),
+ex('2.2', 'Probá la validez de estos razonamientos. El signo ∴ se lee «por lo tanto» y marca la conclusión.\n\n' + '\n\n'.join(f'**{k})**\n\n{planteo(x[0], x[1])}' for k, x in P.items()),
    'Partimos de las premisas y agregamos renglones hasta llegar a la conclusión. Los números indican qué renglones usa cada paso. Hay más de un camino correcto.\n\n'
    + '\n\n'.join(f'**{k})** {x[3]}'.rstrip() + f'\n\n{deduccion(x[0], x[1], *x[2])}' for k, x in P.items())
    + '\n\nEn todos llegamos a la conclusión: **los once razonamientos son válidos.**')
