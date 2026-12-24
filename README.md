@@ -1,6 +1,6 @@
 # Matemática para Informática 1 · ejercicios resueltos
 
-Ejercicios de lógica y divisibilidad de Matemática para Informática 1, de la Universidad Nacional de Hurlingham (UNAHUR), resueltos paso a paso.
+Ejercicios de lógica, divisibilidad y cuantificadores de Matemática para Informática 1, de la Universidad Nacional de Hurlingham (UNAHUR), resueltos paso a paso.
 
 Cada solución está plegada, para que intentes el ejercicio antes de verla.
 
@@ -13,7 +13,7 @@ Cada solución está plegada, para que intentes el ejercicio antes de verla.
 | **1** | **Lógica proposicional:** tablas de verdad, leyes lógicas y circuitos | 13 | **[Ver](tema-1/README.md) · [PDF](tema-1/tema-1.pdf)** |
 | **2** | **Razonamientos deductivos:** reglas de inferencia y contraejemplos | 4 | **[Ver](tema-2/README.md) · [PDF](tema-2/tema-2.pdf)** |
 | **3** | **Divisibilidad entera:** cociente y resto, demostraciones y MCD | 12 | **[Ver](tema-3/README.md) · [PDF](tema-3/tema-3.pdf)** |
-| 4 | Funciones proposicionales y cuantificadores | 5 | En preparación |
+| **4** | **Funciones proposicionales y cuantificadores:** pasar a símbolos, negar y decidir si es V o F | 5 | **[Ver](tema-4/README.md) · [PDF](tema-4/tema-4.pdf)** |
 | 5 | Conjuntos | 21 | En preparación |
 
 ## Cómo usarlo

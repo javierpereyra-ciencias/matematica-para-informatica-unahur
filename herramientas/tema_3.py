@@ -1,12 +1,6 @@
 """Tema 3: divisibilidad entera (GTP2, primera parte, ejercicios 1 a 12)."""
-import re
 from math import gcd
-from paginas import ex, incisos, sec, tema
-
-
-def M(t):
-    """$…$ pasa a la forma de fórmula que usa GitHub. El punto de multiplicar se escribe ·"""
-    return re.sub(r'\$([^$]+)\$', lambda g: '$`' + g[1].replace('·', r' \cdot ') + '`$', t)
+from paginas import M, ex, incisos, sec, tema
 
 
 def s(n): return f'({n})' if n < 0 else str(n)

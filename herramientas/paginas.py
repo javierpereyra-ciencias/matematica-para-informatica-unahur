@@ -1,11 +1,17 @@
 """Arma las páginas: encabezados, consignas y soluciones plegables."""
 import re
 from pathlib import Path
-from logica import F, circuito, uni
+from logica import F, NO, circuito, uni
 
 RAIZ = Path(__file__).resolve().parents[1]
 paginas = {}
 actual = None
+
+
+def M(t):
+    """$…$ pasa a la forma de fórmula que usa GitHub. Adentro se puede escribir ·, ~, ∀ y ∃ directamente."""
+    signos = {'·': r' \cdot ', '~': NO, '∀': r'\forall ', '∃': r'\exists '}
+    return re.sub(r'\$([^$]+)\$', lambda g: '$`' + ''.join(signos.get(c, c) for c in g[1]) + '`$', t)
 
 
 def tema(n, titulo, fuente):
