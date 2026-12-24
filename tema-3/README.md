@@ -476,7 +476,7 @@ Una persona gasta 249 pesos en juguetes. Compra unicornios de 3,30 pesos y dinos
 <details>
 <summary><b>Ver solución</b></summary>
 
-**Planteo.** Llamamos $`u`$ a los unicornios y $`d`$ a los dinosaurios: $`3{,}30u + 2{,}90d = 249`$
+**Planteo.** Llamamos $`u`$ a los unicornios y $`d`$ a los dinosaurios: $`\text{3,30}u + \text{2,90}d = 249`$
 
 Multiplicamos por 10 para trabajar con enteros: $`33u + 29d = 2490`$
 
@@ -499,8 +499,8 @@ $`d = 19920 - 33t`$
 
 **Las que sirven.** Ninguna cantidad puede ser negativa:
 
-- $`u \ge 0`$ pide $`t \ge 601{,}03…`$
-- $`d \ge 0`$ pide $`t \le 603{,}63…`$
+- $`u \ge 0`$ pide $`t \ge \text{601,03}…`$
+- $`d \ge 0`$ pide $`t \le \text{603,63}…`$
 
 Entonces $`t`$ puede ser 602 o 603.
 
@@ -511,8 +511,8 @@ Entonces $`t`$ puede ser 602 o 603.
 
 **Control:**
 
-- 28 y 54: $`92{,}40 + 156{,}60 = 249`$
-- 57 y 21: $`188{,}10 + 60{,}90 = 249`$
+- 28 y 54: $`\text{92,40} + \text{156,60} = 249`$
+- 57 y 21: $`\text{188,10} + \text{60,90} = 249`$
 
 **Respuesta:** hay dos posibilidades: **28 unicornios y 54 dinosaurios, o 57 unicornios y 21 dinosaurios.** Con los datos del problema no se puede saber cuál de las dos fue.
 

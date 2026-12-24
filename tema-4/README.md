@@ -170,7 +170,7 @@ Al negar una implicación queda el antecedente **y** la negación del consecuent
 
 **d)** El logaritmo solo existe para números positivos, así que x se toma en $`ℝ^+.`$
 
-- **Premisa:** $`\exists x \in ℝ^+: \log\,x < 0.`$ **Verdadera:** $`\log\,0{,}1 = -1.`$
+- **Premisa:** $`\exists x \in ℝ^+: \log\,x < 0.`$ **Verdadera:** $`\log\,\text{0,1} = -1.`$
 - **Negación:** $`\forall x \in ℝ^+: \log\,x \ge 0.`$ **Falsa:** 0,1 es un contraejemplo.
 - **En palabras:** el logaritmo de todo número real positivo es mayor o igual que 0.
 
