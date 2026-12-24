@@ -54,7 +54,8 @@ def cadena(inicio, *pasos):
     r = [f'${inicio}$']; previo = inicio
     for e, ley in pasos:
         assert iguales(previo, e), (previo, e)
-        r.append(f'$= {e}$ · *{ley}*'); previo = e
+        # GitHub no dibuja una fórmula al final de la cursiva: va afuera.
+        r.append(f'$= {e}$ · ' + re.sub(r' (\$[^$]+\$)\*$', r'* \1', f'*{ley}*')); previo = e
     return '\n\n'.join(r)
 
 

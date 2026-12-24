@@ -816,7 +816,7 @@ $`(A - B)  \cup  (A^c  \cap  B^c)  \cup  (A^c  \cap  B)`$
 
 $`= (A  \cap  B^c)  \cup  (A^c  \cap  B^c)  \cup  (A^c  \cap  B)`$ · *diferencia*
 
-$`= [(A  \cup  A^c)  \cap  B^c]  \cup  (A^c  \cap  B)`$ · *distributiva, sacando factor común $`B^c`$*
+$`= [(A  \cup  A^c)  \cap  B^c]  \cup  (A^c  \cap  B)`$ · *distributiva, sacando factor común* $`B^c`$
 
 $`= (U  \cap  B^c)  \cup  (A^c  \cap  B)`$ · *complemento*
 
