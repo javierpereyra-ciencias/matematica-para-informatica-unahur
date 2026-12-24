@@ -14,7 +14,7 @@ Una **proposición** es una oración que afirma algo y es verdadera (V) o falsa 
 
 | Conectivo | Se lee | Cuándo es verdadera |
 |:-:|---|---|
-| $`\neg p`$ | no p | cuando p es falsa |
+| $`\neg\;p`$ | no p | cuando p es falsa |
 | $`p \land q`$ | p y q | solo si las dos son verdaderas |
 | $`p \lor q`$ | p o q | si al menos una es verdadera |
 | $`p \veebar q`$ | o bien p, o bien q | si exactamente una es verdadera |
@@ -36,12 +36,12 @@ La guía escribe la negación con ∼ y la implicación con ⇒. Acá usamos ¬ 
 | Idempotencia | $`p \land p`$ ≡ $`p`$ | $`p \lor p`$ ≡ $`p`$ |
 | Identidad | $`p \land \mathrm{T}`$ ≡ $`p`$ | $`p \lor \mathrm{F}`$ ≡ $`p`$ |
 | Dominación | $`p \land \mathrm{F}`$ ≡ $`\mathrm{F}`$ | $`p \lor \mathrm{T}`$ ≡ $`\mathrm{T}`$ |
-| Negación | $`p \land \neg p`$ ≡ $`\mathrm{F}`$ | $`p \lor \neg p`$ ≡ $`\mathrm{T}`$ |
+| Negación | $`p \land \neg\;p`$ ≡ $`\mathrm{F}`$ | $`p \lor \neg\;p`$ ≡ $`\mathrm{T}`$ |
 | Absorción | $`p \land (p \lor q)`$ ≡ $`p`$ | $`p \lor (p \land q)`$ ≡ $`p`$ |
-| De Morgan | $`\neg (p \land q)`$ ≡ $`\neg p \lor \neg q`$ | $`\neg (p \lor q)`$ ≡ $`\neg p \land \neg q`$ |
+| De Morgan | $`\neg\;(p \land q)`$ ≡ $`\neg\;p \lor \neg\;q`$ | $`\neg\;(p \lor q)`$ ≡ $`\neg\;p \land \neg\;q`$ |
 | Distributiva | $`p \land (q \lor r)`$ ≡ $`(p \land q) \lor (p \land r)`$ | $`p \lor (q \land r)`$ ≡ $`(p \lor q) \land (p \lor r)`$ |
 
-Además: **involución**, $`\neg \neg p`$ ≡ $`p;`$ **condicional**, $`p \to q`$ ≡ $`\neg p \lor q;`$ **bicondicional**, $`p \leftrightarrow q`$ ≡ $`(p \to q) \land (q \to p).`$ También valen la conmutativa y la asociativa.
+Además: **involución**, $`\neg\;\neg\;p`$ ≡ $`p;`$ **condicional**, $`p \to q`$ ≡ $`\neg\;p \lor q;`$ **bicondicional**, $`p \leftrightarrow q`$ ≡ $`(p \to q) \land (q \to p).`$ También valen la conmutativa y la asociativa.
 
 ## Proposiciones
 
@@ -98,11 +98,11 @@ Sean p: «termino el trabajo temprano», q: «jugaré al tenis con amigos», r: 
 
 **a)** $`p \to q`$
 
-**b)** $`r \land \neg s \leftrightarrow q`$
+**b)** $`r \land \neg\;s \leftrightarrow q`$
 
-**c)** $`\neg (p \land q)`$
+**c)** $`\neg\;(p \land q)`$
 
-**d)** $`\neg p \land \neg q`$
+**d)** $`\neg\;p \land \neg\;q`$
 
 **e)** $`r \lor (p \land q)`$
 
@@ -164,9 +164,9 @@ En cada inciso elegimos las letras de nuevo.
 
 **f)** p: «Paula usa el cinturón»; q: «Paula puede transitar». La condición es lo que viene después del «si», aunque esté escrita al final. **Queda** $`p \to q.`$
 
-**g)** p: «el número es impar»; q: «el número es múltiplo de dos». **Queda** $`p \leftrightarrow \neg q.`$
+**g)** p: «el número es impar»; q: «el número es múltiplo de dos». **Queda** $`p \leftrightarrow \neg\;q.`$
 
-**h)** p: «Sarmiento fue presidente argentino». **Queda** $`\neg p.`$ (Es falsa, porque Sarmiento sí fue presidente.)
+**h)** p: «Sarmiento fue presidente argentino». **Queda** $`\neg\;p.`$ (Es falsa, porque Sarmiento sí fue presidente.)
 
 **i)** p, q y r: «la tecnología / la biología / la antropología es un campo de investigación». **Queda** $`p \land q \land r.`$
 
@@ -180,26 +180,26 @@ En cada inciso elegimos las letras de nuevo.
 
 Sabiendo que p es F, q es V, r es V y s es F, hallá el valor de verdad de:
 
-**a)** $`p \land \neg q \to r \lor s`$
+**a)** $`p \land \neg\;q \to r \lor s`$
 
-**b)** $`p \land (\neg q \to r \lor s)`$
+**b)** $`p \land (\neg\;q \to r \lor s)`$
 
-**c)** $`\neg (p \lor q) \leftrightarrow p \land r`$
+**c)** $`\neg\;(p \lor q) \leftrightarrow p \land r`$
 
-**d)** $`(q \lor r) \land \neg s`$
+**d)** $`(q \lor r) \land \neg\;s`$
 
 <details>
 <summary><b>Ver solución</b></summary>
 
 Reemplazamos cada letra por su valor y resolvemos de adentro hacia afuera.
 
-**a)** $`p \land \neg q`$ es F ∧ F = F. Con el antecedente falso, la implicación es verdadera. **V**
+**a)** $`p \land \neg\;q`$ es F ∧ F = F. Con el antecedente falso, la implicación es verdadera. **V**
 
 **b)** Es una conjunción y su primera parte, p, es F. **F**
 
-**c)** $`p \lor q`$ es V, entonces $`\neg (p \lor q)`$ es F. Y $`p \land r`$ es F ∧ V = F. Los dos lados son iguales. **V**
+**c)** $`p \lor q`$ es V, entonces $`\neg\;(p \lor q)`$ es F. Y $`p \land r`$ es F ∧ V = F. Los dos lados son iguales. **V**
 
-**d)** $`q \lor r`$ es V y $`\neg s`$ es V. **V**
+**d)** $`q \lor r`$ es V y $`\neg\;s`$ es V. **V**
 
 **Para comparar:** a y b tienen los mismos símbolos. Los paréntesis cambian el resultado.
 
@@ -211,32 +211,32 @@ Reemplazamos cada letra por su valor y resolvemos de adentro hacia afuera.
 
 ¿Alcanza la información para conocer el valor de verdad?
 
-**a)** $`q \lor \neg q \leftrightarrow r,`$ con r verdadera
+**a)** $`q \lor \neg\;q \leftrightarrow r,`$ con r verdadera
 
-**b)** $`\neg p \to (t \lor q) \land s,`$ con p falsa
+**b)** $`\neg\;p \to (t \lor q) \land s,`$ con p falsa
 
-**c)** $`\neg p \to (t \lor q) \land s,`$ con p verdadera
+**c)** $`\neg\;p \to (t \lor q) \land s,`$ con p verdadera
 
-**d)** $`(t \land s) \lor \neg p \to q \lor t,`$ con q verdadera
+**d)** $`(t \land s) \lor \neg\;p \to q \lor t,`$ con q verdadera
 
 **e)** $`(p \to q) \to r,`$ con r verdadera
 
-**f)** $`p \lor q \leftrightarrow \neg p \land \neg q,`$ con q verdadera
+**f)** $`p \lor q \leftrightarrow \neg\;p \land \neg\;q,`$ con q verdadera
 
 <details>
 <summary><b>Ver solución</b></summary>
 
-**a)** $`q \lor \neg q`$ siempre es V, y r también. V ↔ V. **Alcanza: es V.**
+**a)** $`q \lor \neg\;q`$ siempre es V, y r también. V ↔ V. **Alcanza: es V.**
 
-**b)** $`\neg p`$ es V, así que todo depende de $`(t \lor q) \land s.`$ Si t, q y s son V, da V; si s es F, da F. **No alcanza.**
+**b)** $`\neg\;p`$ es V, así que todo depende de $`(t \lor q) \land s.`$ Si t, q y s son V, da V; si s es F, da F. **No alcanza.**
 
-**c)** $`\neg p`$ es F. Con antecedente falso, la implicación es verdadera. **Alcanza: es V.**
+**c)** $`\neg\;p`$ es F. Con antecedente falso, la implicación es verdadera. **Alcanza: es V.**
 
 **d)** Como q es V, $`q \lor t`$ es V. Con consecuente verdadero, la implicación es verdadera. **Alcanza: es V.**
 
 **e)** El consecuente r es V. **Alcanza: es V.**
 
-**f)** $`p \lor q`$ es V porque q es V. $`\neg q`$ es F, entonces $`\neg p \land \neg q`$ es F. V ↔ F. **Alcanza: es F.**
+**f)** $`p \lor q`$ es V porque q es V. $`\neg\;q`$ es F, entonces $`\neg\;p \land \neg\;q`$ es F. V ↔ F. **Alcanza: es F.**
 
 </details>
 
@@ -246,18 +246,18 @@ Reemplazamos cada letra por su valor y resolvemos de adentro hacia afuera.
 
 Sabiendo que q es verdadera, hallá todos los valores de p, r y s que hacen verdadera a:
 
-$`[q \to (\neg p \lor r) \land \neg s]`$ $`{}\land (\neg s \to \neg r \land q)`$
+$`[q \to (\neg\;p \lor r) \land \neg\;s]`$ $`{}\land (\neg\;s \to \neg\;r \land q)`$
 
 <details>
 <summary><b>Ver solución</b></summary>
 
 Es una conjunción: las dos partes tienen que ser verdaderas.
 
-**Primera parte.** Como q es V, tiene que ser V $`(\neg p \lor r) \land \neg s.`$ Entonces $`\neg s`$ es V, o sea **s es F**, y además $`\neg p \lor r`$ es V.
+**Primera parte.** Como q es V, tiene que ser V $`(\neg\;p \lor r) \land \neg\;s.`$ Entonces $`\neg\;s`$ es V, o sea **s es F**, y además $`\neg\;p \lor r`$ es V.
 
-**Segunda parte.** Como $`\neg s`$ es V, tiene que ser V $`\neg r \land q.`$ Entonces **r es F**.
+**Segunda parte.** Como $`\neg\;s`$ es V, tiene que ser V $`\neg\;r \land q.`$ Entonces **r es F**.
 
-**Volvemos a la primera.** $`\neg p \lor r`$ es V con r falsa, así que $`\neg p`$ es V: **p es F**.
+**Volvemos a la primera.** $`\neg\;p \lor r`$ es V con r falsa, así que $`\neg\;p`$ es V: **p es F**.
 
 **Respuesta:** hay una sola asignación: p, r y s son las tres falsas.
 
@@ -271,7 +271,7 @@ Sabiendo que $`p \to q`$ es falsa, hallá el valor de verdad de:
 
 **a)** $`p \lor q`$
 
-**b)** $`\neg p \land q`$
+**b)** $`\neg\;p \land q`$
 
 **c)** $`p \land q`$
 
@@ -296,7 +296,7 @@ Hallá todos los valores de las proposiciones simples que hacen **falsas** a:
 
 **a)** $`(p \land q) \land r \to s \lor t`$
 
-**b)** $`p \land (q \land r) \to s \land \neg t`$
+**b)** $`p \land (q \land r) \to s \land \neg\;t`$
 
 <details>
 <summary><b>Ver solución</b></summary>
@@ -307,7 +307,7 @@ Para que una implicación sea falsa, el antecedente tiene que ser V y el consecu
 
 **Respuesta:** p, q y r verdaderas; s y t falsas. Es el único caso.
 
-**b)** Otra vez p, q y r son V. El consecuente $`s \land \neg t`$ es V solo con s V y t F, así que es F en los otros tres casos.
+**b)** Otra vez p, q y r son V. El consecuente $`s \land \neg\;t`$ es V solo con s V y t F, así que es F en los otros tres casos.
 
 **Respuesta:** p, q y r verdaderas, con:
 
@@ -325,15 +325,15 @@ Para que una implicación sea falsa, el antecedente tiene que ser V y el consecu
 
 Hacé la tabla de verdad y decidí si es tautología, falacia o contingencia. (Los incisos llevan las letras de la guía.)
 
-**a)** $`p \leftrightarrow \neg p`$
+**a)** $`p \leftrightarrow \neg\;p`$
 
-**b)** $`(p \to q) \land \neg q \to \neg p`$
+**b)** $`(p \to q) \land \neg\;q \to \neg\;p`$
 
-**c)** $`(p \lor q) \land r \to p \land \neg q`$
+**c)** $`(p \lor q) \land r \to p \land \neg\;q`$
 
 **d)** $`p \land q \to p \lor q`$
 
-**i)** $`\neg (p \lor \neg p)`$
+**i)** $`\neg\;(p \lor \neg\;p)`$
 
 **j)** $`p \to p \land q`$
 
@@ -346,7 +346,7 @@ Miramos la última columna, en negrita: todas V es tautología, todas F es falac
 
 **a)**
 
-| $`p`$ | $`\neg p`$ | $`p \leftrightarrow \neg p`$ |
+| $`p`$ | $`\neg\;p`$ | $`p \leftrightarrow \neg\;p`$ |
 |:-:|:-:|:-:|
 | V | F | **F** |
 | F | V | **F** |
@@ -355,7 +355,7 @@ Miramos la última columna, en negrita: todas V es tautología, todas F es falac
 
 **b)**
 
-| $`p`$ | $`q`$ | $`p \to q`$ | $`\neg q`$ | $`(p \to q) \land \neg q`$ | $`\neg p`$ | $`(p \to q) \land \neg q \to \neg p`$ |
+| $`p`$ | $`q`$ | $`p \to q`$ | $`\neg\;q`$ | $`(p \to q) \land \neg\;q`$ | $`\neg\;p`$ | $`(p \to q) \land \neg\;q \to \neg\;p`$ |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | V | V | V | F | F | F | **V** |
 | V | F | F | V | F | F | **V** |
@@ -366,7 +366,7 @@ Miramos la última columna, en negrita: todas V es tautología, todas F es falac
 
 **c)**
 
-| $`p`$ | $`q`$ | $`r`$ | $`p \lor q`$ | $`(p \lor q) \land r`$ | $`\neg q`$ | $`p \land \neg q`$ | $`(p \lor q) \land r \to p \land \neg q`$ |
+| $`p`$ | $`q`$ | $`r`$ | $`p \lor q`$ | $`(p \lor q) \land r`$ | $`\neg\;q`$ | $`p \land \neg\;q`$ | $`(p \lor q) \land r \to p \land \neg\;q`$ |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | V | V | V | V | V | F | F | **F** |
 | V | V | F | V | F | F | F | **V** |
@@ -392,7 +392,7 @@ Miramos la última columna, en negrita: todas V es tautología, todas F es falac
 
 **i)**
 
-| $`p`$ | $`\neg p`$ | $`p \lor \neg p`$ | $`\neg (p \lor \neg p)`$ |
+| $`p`$ | $`\neg\;p`$ | $`p \lor \neg\;p`$ | $`\neg\;(p \lor \neg\;p)`$ |
 |:-:|:-:|:-:|:-:|
 | V | F | V | **F** |
 | F | V | V | **F** |
@@ -437,13 +437,13 @@ En un circuito, cada letra es un interruptor: cerrado (V) deja pasar la corrient
 
 Demostrá estas equivalencias. (Los incisos llevan las letras de la guía.)
 
-**a)** $`p \to q`$ ≡ $`\neg (p \land \neg q)`$
+**a)** $`p \to q`$ ≡ $`\neg\;(p \land \neg\;q)`$
 
 **b)** $`p \lor (q \land r)`$ ≡ $`(p \lor q) \land (p \lor r)`$
 
 **c)** $`(p \land q) \land r`$ ≡ $`p \land (q \land r)`$
 
-**d)** $`\neg (p \lor q)`$ ≡ $`\neg p \land \neg q`$
+**d)** $`\neg\;(p \lor q)`$ ≡ $`\neg\;p \land \neg\;q`$
 
 **l)** $`p \leftrightarrow q`$ ≡ $`(p \to q) \land (q \to p)`$
 
@@ -454,7 +454,7 @@ Dos proposiciones son equivalentes si sus tablas dan lo mismo en todas las filas
 
 **a)**
 
-| $`p`$ | $`q`$ | $`\neg q`$ | $`p \land \neg q`$ | $`p \to q`$ | $`\neg (p \land \neg q)`$ |
+| $`p`$ | $`q`$ | $`\neg\;q`$ | $`p \land \neg\;q`$ | $`p \to q`$ | $`\neg\;(p \land \neg\;q)`$ |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | V | V | F | F | **V** | **V** |
 | V | F | V | V | **F** | **F** |
@@ -465,11 +465,11 @@ También sale con leyes:
 
 $`p \to q`$
 
-$`\equiv`$ $`\neg p \lor q`$ · *condicional*
+$`\equiv`$ $`\neg\;p \lor q`$ · *condicional*
 
-$`\equiv`$ $`\neg p \lor \neg \neg q`$ · *involución*
+$`\equiv`$ $`\neg\;p \lor \neg\;\neg\;q`$ · *involución*
 
-$`\equiv`$ $`\neg (p \land \neg q)`$ · *De Morgan*
+$`\equiv`$ $`\neg\;(p \land \neg\;q)`$ · *De Morgan*
 
 **b)**
 
@@ -499,7 +499,7 @@ $`\equiv`$ $`\neg (p \land \neg q)`$ · *De Morgan*
 
 **d)**
 
-| $`p`$ | $`q`$ | $`p \lor q`$ | $`\neg p`$ | $`\neg q`$ | $`\neg (p \lor q)`$ | $`\neg p \land \neg q`$ |
+| $`p`$ | $`q`$ | $`p \lor q`$ | $`\neg\;p`$ | $`\neg\;q`$ | $`\neg\;(p \lor q)`$ | $`\neg\;p \land \neg\;q`$ |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | V | V | V | F | F | **F** | **F** |
 | V | F | V | F | V | **F** | **F** |
@@ -525,26 +525,26 @@ En los cinco casos las dos columnas son iguales: **las equivalencias quedan demo
 
 Simplificá con leyes lógicas, indicá qué ley usás en cada paso y dibujá el circuito. (Los incisos llevan las letras de la guía.)
 
-**a)** $`\neg (\neg p \lor \neg q)`$
+**a)** $`\neg\;(\neg\;p \lor \neg\;q)`$
 
-**b)** $`\neg (p \lor q) \lor (\neg p \land q)`$
+**b)** $`\neg\;(p \lor q) \lor (\neg\;p \land q)`$
 
-**c)** $`(p \land \neg q)`$ $`{}\lor (\neg p \land q)`$ $`{}\lor (\neg p \land \neg q)`$
+**c)** $`(p \land \neg\;q)`$ $`{}\lor (\neg\;p \land q)`$ $`{}\lor (\neg\;p \land \neg\;q)`$
 
-**d)** $`[(\neg p \to q) \land r]`$ $`{}\lor (q \land r)`$ $`{}\lor \neg (\neg p \lor \neg r)`$
+**d)** $`[(\neg\;p \to q) \land r]`$ $`{}\lor (q \land r)`$ $`{}\lor \neg\;(\neg\;p \lor \neg\;r)`$
 
 **e)** $`[(s \land q) \lor (t \land q)]`$ $`{}\land (s \lor t \to q)`$
 
-**m)** $`(p \leftrightarrow q)`$ $`{}\land (\neg p \lor q)`$ $`{}\land \neg (p \land \neg q)`$
+**m)** $`(p \leftrightarrow q)`$ $`{}\land (\neg\;p \lor q)`$ $`{}\land \neg\;(p \land \neg\;q)`$
 
 <details>
 <summary><b>Ver solución</b></summary>
 
 Cada circuito corresponde a la expresión ya simplificada.
 
-**a)** $`\neg (\neg p \lor \neg q)`$
+**a)** $`\neg\;(\neg\;p \lor \neg\;q)`$
 
-$`\equiv`$ $`\neg \neg p \land \neg \neg q`$ · *De Morgan*
+$`\equiv`$ $`\neg\;\neg\;p \land \neg\;\neg\;q`$ · *De Morgan*
 
 $`\equiv`$ $`p \land q`$ · *involución*
 
@@ -552,37 +552,37 @@ $`\equiv`$ $`p \land q`$ · *involución*
 
 <img src="img/11-a.png" alt="Circuito de p ∧ q">
 
-**b)** $`\neg (p \lor q) \lor (\neg p \land q)`$
+**b)** $`\neg\;(p \lor q) \lor (\neg\;p \land q)`$
 
-$`\equiv`$ $`(\neg p \land \neg q) \lor (\neg p \land q)`$ · *De Morgan*
+$`\equiv`$ $`(\neg\;p \land \neg\;q) \lor (\neg\;p \land q)`$ · *De Morgan*
 
-$`\equiv`$ $`\neg p \land (\neg q \lor q)`$ · *distributiva, sacando factor común ¬p*
+$`\equiv`$ $`\neg\;p \land (\neg\;q \lor q)`$ · *distributiva, sacando factor común ¬p*
 
-$`\equiv`$ $`\neg p \land \mathrm{T}`$ · *negación*
+$`\equiv`$ $`\neg\;p \land \mathrm{T}`$ · *negación*
 
-$`\equiv`$ $`\neg p`$ · *identidad*
+$`\equiv`$ $`\neg\;p`$ · *identidad*
 
-**Resultado:** $`\neg p.`$ Un solo interruptor, que está cerrado cuando p es F.
+**Resultado:** $`\neg\;p.`$ Un solo interruptor, que está cerrado cuando p es F.
 
 <img src="img/11-b.png" alt="Circuito de ¬p">
 
-**c)** $`(p \land \neg q)`$ $`{}\lor (\neg p \land q)`$ $`{}\lor (\neg p \land \neg q)`$
+**c)** $`(p \land \neg\;q)`$ $`{}\lor (\neg\;p \land q)`$ $`{}\lor (\neg\;p \land \neg\;q)`$
 
-$`\equiv`$ $`(p \land \neg q)`$ $`{}\lor [\neg p \land (q \lor \neg q)]`$ · *distributiva*
+$`\equiv`$ $`(p \land \neg\;q)`$ $`{}\lor [\neg\;p \land (q \lor \neg\;q)]`$ · *distributiva*
 
-$`\equiv`$ $`(p \land \neg q) \lor \neg p`$ · *negación e identidad*
+$`\equiv`$ $`(p \land \neg\;q) \lor \neg\;p`$ · *negación e identidad*
 
-$`\equiv`$ $`(p \lor \neg p) \land (\neg q \lor \neg p)`$ · *distributiva*
+$`\equiv`$ $`(p \lor \neg\;p) \land (\neg\;q \lor \neg\;p)`$ · *distributiva*
 
-$`\equiv`$ $`\neg q \lor \neg p`$ · *negación e identidad*
+$`\equiv`$ $`\neg\;q \lor \neg\;p`$ · *negación e identidad*
 
-$`\equiv`$ $`\neg p \lor \neg q`$ · *conmutativa*
+$`\equiv`$ $`\neg\;p \lor \neg\;q`$ · *conmutativa*
 
-**Resultado:** $`\neg p \lor \neg q.`$ Dos interruptores en paralelo.
+**Resultado:** $`\neg\;p \lor \neg\;q.`$ Dos interruptores en paralelo.
 
 <img src="img/11-c.png" alt="Circuito de ¬p ∨ ¬q">
 
-**d)** $`[(\neg p \to q) \land r]`$ $`{}\lor (q \land r)`$ $`{}\lor \neg (\neg p \lor \neg r)`$
+**d)** $`[(\neg\;p \to q) \land r]`$ $`{}\lor (q \land r)`$ $`{}\lor \neg\;(\neg\;p \lor \neg\;r)`$
 
 $`\equiv`$ $`[(p \lor q) \land r]`$ $`{}\lor (q \land r)`$ $`{}\lor (p \land r)`$ · *condicional, De Morgan e involución*
 
@@ -598,9 +598,9 @@ $`\equiv`$ $`(p \lor q) \land r`$ · *asociativa, conmutativa e idempotencia*
 
 $`\equiv`$ $`[(s \lor t) \land q] \land (s \lor t \to q)`$ · *distributiva*
 
-$`\equiv`$ $`[(s \lor t) \land q]`$ $`{}\land [\neg (s \lor t) \lor q]`$ · *condicional*
+$`\equiv`$ $`[(s \lor t) \land q]`$ $`{}\land [\neg\;(s \lor t) \lor q]`$ · *condicional*
 
-$`\equiv`$ $`(s \lor t)`$ $`{}\land [q \land [\neg (s \lor t) \lor q]]`$ · *asociativa*
+$`\equiv`$ $`(s \lor t)`$ $`{}\land [q \land [\neg\;(s \lor t) \lor q]]`$ · *asociativa*
 
 $`\equiv`$ $`(s \lor t) \land q`$ · *absorción*
 
@@ -608,19 +608,19 @@ $`\equiv`$ $`(s \lor t) \land q`$ · *absorción*
 
 <img src="img/11-e.png" alt="Circuito de (s ∨ t) ∧ q">
 
-**m)** $`(p \leftrightarrow q)`$ $`{}\land (\neg p \lor q)`$ $`{}\land \neg (p \land \neg q)`$
+**m)** $`(p \leftrightarrow q)`$ $`{}\land (\neg\;p \lor q)`$ $`{}\land \neg\;(p \land \neg\;q)`$
 
-$`\equiv`$ $`(p \leftrightarrow q)`$ $`{}\land (\neg p \lor q)`$ $`{}\land (\neg p \lor q)`$ · *De Morgan e involución*
+$`\equiv`$ $`(p \leftrightarrow q)`$ $`{}\land (\neg\;p \lor q)`$ $`{}\land (\neg\;p \lor q)`$ · *De Morgan e involución*
 
-$`\equiv`$ $`(p \leftrightarrow q) \land (\neg p \lor q)`$ · *idempotencia*
+$`\equiv`$ $`(p \leftrightarrow q) \land (\neg\;p \lor q)`$ · *idempotencia*
 
-$`\equiv`$ $`[(p \to q) \land (q \to p)]`$ $`{}\land (\neg p \lor q)`$ · *bicondicional*
+$`\equiv`$ $`[(p \to q) \land (q \to p)]`$ $`{}\land (\neg\;p \lor q)`$ · *bicondicional*
 
-$`\equiv`$ $`[(\neg p \lor q) \land (\neg q \lor p)]`$ $`{}\land (\neg p \lor q)`$ · *condicional*
+$`\equiv`$ $`[(\neg\;p \lor q) \land (\neg\;q \lor p)]`$ $`{}\land (\neg\;p \lor q)`$ · *condicional*
 
-$`\equiv`$ $`(\neg p \lor q) \land (\neg q \lor p)`$ · *conmutativa, asociativa e idempotencia*
+$`\equiv`$ $`(\neg\;p \lor q) \land (\neg\;q \lor p)`$ · *conmutativa, asociativa e idempotencia*
 
-**Resultado:** $`(\neg p \lor q) \land (\neg q \lor p).`$ Es lo mismo que $`p \leftrightarrow q`$: la expresión original se reduce a su primera parte.
+**Resultado:** $`(\neg\;p \lor q) \land (\neg\;q \lor p).`$ Es lo mismo que $`p \leftrightarrow q`$: la expresión original se reduce a su primera parte.
 
 <img src="img/11-m.png" alt="Circuito de (¬p ∨ q) ∧ (¬q ∨ p)">
 
@@ -653,11 +653,11 @@ $`\equiv`$ $`(\neg p \lor q) \land (\neg q \lor p)`$ · *conmutativa, asociativa
 
 **a)** Arriba hay p y ¬q en serie. Abajo, p y r en paralelo, y todo eso en serie con q.
 
-$`(p \land \neg q) \lor [(p \lor r) \land q]`$
+$`(p \land \neg\;q) \lor [(p \lor r) \land q]`$
 
-$`\equiv`$ $`(p \land \neg q)`$ $`{}\lor (p \land q)`$ $`{}\lor (r \land q)`$ · *distributiva*
+$`\equiv`$ $`(p \land \neg\;q)`$ $`{}\lor (p \land q)`$ $`{}\lor (r \land q)`$ · *distributiva*
 
-$`\equiv`$ $`[p \land (\neg q \lor q)] \lor (r \land q)`$ · *distributiva, sacando factor común p*
+$`\equiv`$ $`[p \land (\neg\;q \lor q)] \lor (r \land q)`$ · *distributiva, sacando factor común p*
 
 $`\equiv`$ $`p \lor (r \land q)`$ · *negación e identidad*
 
@@ -669,49 +669,49 @@ $`\equiv`$ $`p \lor (q \land r)`$ · *conmutativa*
 
 **b)** Son tres ramas en paralelo, cada una con dos interruptores en serie.
 
-$`(p \land q)`$ $`{}\lor (p \land \neg q)`$ $`{}\lor (\neg p \land \neg q)`$
+$`(p \land q)`$ $`{}\lor (p \land \neg\;q)`$ $`{}\lor (\neg\;p \land \neg\;q)`$
 
-$`\equiv`$ $`[p \land (q \lor \neg q)]`$ $`{}\lor (\neg p \land \neg q)`$ · *distributiva*
+$`\equiv`$ $`[p \land (q \lor \neg\;q)]`$ $`{}\lor (\neg\;p \land \neg\;q)`$ · *distributiva*
 
-$`\equiv`$ $`p \lor (\neg p \land \neg q)`$ · *negación e identidad*
+$`\equiv`$ $`p \lor (\neg\;p \land \neg\;q)`$ · *negación e identidad*
 
-$`\equiv`$ $`(p \lor \neg p) \land (p \lor \neg q)`$ · *distributiva*
+$`\equiv`$ $`(p \lor \neg\;p) \land (p \lor \neg\;q)`$ · *distributiva*
 
-$`\equiv`$ $`p \lor \neg q`$ · *negación e identidad*
+$`\equiv`$ $`p \lor \neg\;q`$ · *negación e identidad*
 
-**Resultado:** $`p \lor \neg q.`$ El circuito equivalente es:
+**Resultado:** $`p \lor \neg\;q.`$ El circuito equivalente es:
 
 <img src="img/12-b-simple.png" alt="Circuito de p ∨ ¬q">
 
 **c)** Son tres ramas en paralelo; la última tiene un solo interruptor.
 
-$`(\neg p \land r) \lor (q \land r) \lor \neg r`$
+$`(\neg\;p \land r) \lor (q \land r) \lor \neg\;r`$
 
-$`\equiv`$ $`[(\neg p \lor q) \land r] \lor \neg r`$ · *distributiva*
+$`\equiv`$ $`[(\neg\;p \lor q) \land r] \lor \neg\;r`$ · *distributiva*
 
-$`\equiv`$ $`[(\neg p \lor q) \lor \neg r]`$ $`{}\land (r \lor \neg r)`$ · *distributiva*
+$`\equiv`$ $`[(\neg\;p \lor q) \lor \neg\;r]`$ $`{}\land (r \lor \neg\;r)`$ · *distributiva*
 
-$`\equiv`$ $`(\neg p \lor q) \lor \neg r`$ · *negación e identidad*
+$`\equiv`$ $`(\neg\;p \lor q) \lor \neg\;r`$ · *negación e identidad*
 
-$`\equiv`$ $`\neg p \lor q \lor \neg r`$ · *asociativa*
+$`\equiv`$ $`\neg\;p \lor q \lor \neg\;r`$ · *asociativa*
 
-**Resultado:** $`\neg p \lor q \lor \neg r.`$ El circuito equivalente es:
+**Resultado:** $`\neg\;p \lor q \lor \neg\;r.`$ El circuito equivalente es:
 
 <img src="img/12-c-simple.png" alt="Circuito de ¬p ∨ q ∨ ¬r">
 
 **d)** Hay un bloque en paralelo y, después, p en serie con todo el bloque.
 
-$`[(p \land q) \lor [(\neg p \land \neg q) \lor q]]`$ $`{}\land p`$
+$`[(p \land q) \lor [(\neg\;p \land \neg\;q) \lor q]]`$ $`{}\land p`$
 
-$`\equiv`$ $`[(p \land q) \lor [(\neg p \lor q) \land (\neg q \lor q)]]`$ $`{}\land p`$ · *distributiva*
+$`\equiv`$ $`[(p \land q) \lor [(\neg\;p \lor q) \land (\neg\;q \lor q)]]`$ $`{}\land p`$ · *distributiva*
 
-$`\equiv`$ $`[(p \land q) \lor (\neg p \lor q)] \land p`$ · *negación e identidad*
+$`\equiv`$ $`[(p \land q) \lor (\neg\;p \lor q)] \land p`$ · *negación e identidad*
 
-$`\equiv`$ $`[\neg p \lor [q \lor (p \land q)]] \land p`$ · *conmutativa y asociativa*
+$`\equiv`$ $`[\neg\;p \lor [q \lor (p \land q)]] \land p`$ · *conmutativa y asociativa*
 
-$`\equiv`$ $`(\neg p \lor q) \land p`$ · *absorción*
+$`\equiv`$ $`(\neg\;p \lor q) \land p`$ · *absorción*
 
-$`\equiv`$ $`(\neg p \land p) \lor (q \land p)`$ · *distributiva*
+$`\equiv`$ $`(\neg\;p \land p) \lor (q \land p)`$ · *distributiva*
 
 $`\equiv`$ $`q \land p`$ · *negación e identidad*
 
@@ -749,8 +749,8 @@ A partir de la directa $`p \to q`$ se arman otras tres:
 | Nombre | Forma |
 |---|:-:|
 | Recíproca | $`q \to p`$ |
-| Inversa | $`\neg p \to \neg q`$ |
-| Contrarrecíproca | $`\neg q \to \neg p`$ |
+| Inversa | $`\neg\;p \to \neg\;q`$ |
+| Contrarrecíproca | $`\neg\;q \to \neg\;p`$ |
 
 **a)**
 - **Recíproca:** si Clara puede responder correctamente, entonces conoce la historia.
@@ -779,7 +779,7 @@ A partir de la directa $`p \to q`$ se arman otras tres:
 
 **¿Cuáles son equivalentes?** Comparamos las cuatro columnas en negrita:
 
-| $`p`$ | $`q`$ | $`\neg q`$ | $`\neg p`$ | $`p \to q`$ | $`\neg q \to \neg p`$ | $`q \to p`$ | $`\neg p \to \neg q`$ |
+| $`p`$ | $`q`$ | $`\neg\;q`$ | $`\neg\;p`$ | $`p \to q`$ | $`\neg\;q \to \neg\;p`$ | $`q \to p`$ | $`\neg\;p \to \neg\;q`$ |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | V | V | F | F | **V** | **V** | **V** | **V** |
 | V | F | V | F | **F** | **F** | **V** | **V** |

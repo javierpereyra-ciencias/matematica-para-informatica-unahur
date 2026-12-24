@@ -41,6 +41,7 @@ def escribir():
         for i, p in enumerate(partes):
             t += ('' if i == 0 else '\n' if partes[i - 1].startswith('## ') else '\n---\n\n') + p
         t = re.sub(r'`\$([.,;])(?=\s)', r'\1`$', t)      # la puntuación va adentro, para que no quede sola en otro renglón
+        t = re.sub(r'\\neg ?', r'\\neg\\;', t)      # sin este espacio, GitHub pega el ¬ a la letra y parece una tachadura
         d = RAIZ / f'tema-{n}'; d.mkdir(exist_ok=True)
         (d / 'README.md').write_text(t, encoding='utf-8', newline='\n')
     print('Temas:', len(paginas), '· ejercicios:', sum(p.startswith('### ') for ps in paginas.values() for p in ps))

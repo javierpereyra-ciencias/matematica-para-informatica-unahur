@@ -20,9 +20,9 @@ Se puede probar de dos maneras:
 | Regla | De | Se deduce |
 |---|---|:-:|
 | Modus ponens | $`p \to q`$ ; $`p`$ | $`q`$ |
-| Modus tollens | $`p \to q`$ ; $`\neg q`$ | $`\neg p`$ |
+| Modus tollens | $`p \to q`$ ; $`\neg\;q`$ | $`\neg\;p`$ |
 | Silogismo hipotético | $`p \to q`$ ; $`q \to r`$ | $`p \to r`$ |
-| Silogismo disyuntivo | $`p \lor q`$ ; $`\neg p`$ | $`q`$ |
+| Silogismo disyuntivo | $`p \lor q`$ ; $`\neg\;p`$ | $`q`$ |
 | Adición | $`p`$ | $`p \lor q`$ |
 | Simplificación | $`p \land q`$ | $`p`$ |
 | Conjunción | $`p`$ ; $`q`$ | $`p \land q`$ |
@@ -53,7 +53,7 @@ Para cada regla armamos el condicional asociado. La última columna, en negrita,
 
 **Modus tollens**
 
-| $`p`$ | $`q`$ | $`p \to q`$ | $`\neg q`$ | $`(p \to q) \land \neg q`$ | $`\neg p`$ | $`(p \to q) \land \neg q \to \neg p`$ |
+| $`p`$ | $`q`$ | $`p \to q`$ | $`\neg\;q`$ | $`(p \to q) \land \neg\;q`$ | $`\neg\;p`$ | $`(p \to q) \land \neg\;q \to \neg\;p`$ |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | V | V | V | F | F | F | **V** |
 | V | F | F | V | F | F | **V** |
@@ -75,7 +75,7 @@ Para cada regla armamos el condicional asociado. La última columna, en negrita,
 
 **Silogismo disyuntivo**
 
-| $`p`$ | $`q`$ | $`p \lor q`$ | $`\neg p`$ | $`(p \lor q) \land \neg p`$ | $`(p \lor q) \land \neg p \to q`$ |
+| $`p`$ | $`q`$ | $`p \lor q`$ | $`\neg\;p`$ | $`(p \lor q) \land \neg\;p`$ | $`(p \lor q) \land \neg\;p \to q`$ |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | V | V | V | F | F | **V** |
 | V | F | V | F | F | **V** |
@@ -129,15 +129,15 @@ $`r \to s`$<br>
 **b)**
 
 $`g \lor (h \to y)`$<br>
-$`\neg g \land \neg y`$<br>
-**∴** $`\neg h`$
+$`\neg\;g \land \neg\;y`$<br>
+**∴** $`\neg\;h`$
 
 **c)**
 
-$`m \to \neg p`$<br>
-$`\neg p \to n`$<br>
+$`m \to \neg\;p`$<br>
+$`\neg\;p \to n`$<br>
 $`m`$<br>
-**∴** $`\neg \neg n`$
+**∴** $`\neg\;\neg\;n`$
 
 **d)**
 
@@ -149,31 +149,31 @@ $`b \to d`$<br>
 
 $`(p \to q) \lor s`$<br>
 $`(p \to q) \to r`$<br>
-$`\neg s \land t`$<br>
+$`\neg\;s \land t`$<br>
 $`r \lor p \to w`$<br>
 **∴** $`w \land t`$
 
 **f)**
 
 $`p \land q`$<br>
-$`\neg \neg q \to r`$<br>
-$`s \to \neg r`$<br>
-$`\neg s \lor w \to t`$<br>
+$`\neg\;\neg\;q \to r`$<br>
+$`s \to \neg\;r`$<br>
+$`\neg\;s \lor w \to t`$<br>
 **∴** $`o \lor t`$
 
 **g)**
 
 $`p \land q`$<br>
-$`r \to \neg q`$<br>
+$`r \to \neg\;q`$<br>
 $`r \lor t`$<br>
-$`\neg s \to \neg t`$<br>
+$`\neg\;s \to \neg\;t`$<br>
 **∴** $`s`$
 
 **h)**
 
 $`h \land w`$<br>
-$`\neg q \to \neg p`$<br>
-$`\neg (r \lor t) \lor s`$<br>
+$`\neg\;q \to \neg\;p`$<br>
+$`\neg\;(r \lor t) \lor s`$<br>
 $`(p \to q) \to r`$<br>
 **∴** $`s \land h`$
 
@@ -182,23 +182,23 @@ $`(p \to q) \to r`$<br>
 $`q \leftrightarrow s`$<br>
 $`p \lor t`$<br>
 $`t \lor w \to h`$<br>
-$`p \to \neg (q \to s)`$<br>
+$`p \to \neg\;(q \to s)`$<br>
 **∴** $`t \land h`$
 
 **j)**
 
 $`p \to q`$<br>
 $`q \to r`$<br>
-$`s \to \neg r`$<br>
+$`s \to \neg\;r`$<br>
 $`p`$<br>
-**∴** $`\neg s`$
+**∴** $`\neg\;s`$
 
 **k)**
 
-$`\neg p \lor q \to r`$<br>
+$`\neg\;p \lor q \to r`$<br>
 $`r \to s \lor t`$<br>
-$`\neg s \land \neg u`$<br>
-$`\neg u \to \neg t`$<br>
+$`\neg\;s \land \neg\;u`$<br>
+$`\neg\;u \to \neg\;t`$<br>
 **∴** $`p`$
 
 <details>
@@ -221,22 +221,22 @@ Partimos de las premisas y agregamos renglones hasta llegar a la conclusión. Lo
 | N.º | Proposición | Justificación |
 |:-:|:--|:--|
 | 1 | $`g \lor (h \to y)`$ | Premisa |
-| 2 | $`\neg g \land \neg y`$ | Premisa |
-| 3 | $`\neg g`$ | Simplificación en 2 |
+| 2 | $`\neg\;g \land \neg\;y`$ | Premisa |
+| 3 | $`\neg\;g`$ | Simplificación en 2 |
 | 4 | $`h \to y`$ | Silogismo disyuntivo en 1 y 3 |
-| 5 | $`\neg y`$ | Simplificación en 2 |
-| 6 | $`\neg h`$ | Modus tollens en 4 y 5 |
+| 5 | $`\neg\;y`$ | Simplificación en 2 |
+| 6 | $`\neg\;h`$ | Modus tollens en 4 y 5 |
 
 **c)**
 
 | N.º | Proposición | Justificación |
 |:-:|:--|:--|
-| 1 | $`m \to \neg p`$ | Premisa |
-| 2 | $`\neg p \to n`$ | Premisa |
+| 1 | $`m \to \neg\;p`$ | Premisa |
+| 2 | $`\neg\;p \to n`$ | Premisa |
 | 3 | $`m`$ | Premisa |
 | 4 | $`m \to n`$ | Silogismo hipotético en 1 y 2 |
 | 5 | $`n`$ | Modus ponens en 4 y 3 |
-| 6 | $`\neg \neg n`$ | Involución en 5 |
+| 6 | $`\neg\;\neg\;n`$ | Involución en 5 |
 
 **d)**
 
@@ -254,9 +254,9 @@ Partimos de las premisas y agregamos renglones hasta llegar a la conclusión. Lo
 |:-:|:--|:--|
 | 1 | $`(p \to q) \lor s`$ | Premisa |
 | 2 | $`(p \to q) \to r`$ | Premisa |
-| 3 | $`\neg s \land t`$ | Premisa |
+| 3 | $`\neg\;s \land t`$ | Premisa |
 | 4 | $`r \lor p \to w`$ | Premisa |
-| 5 | $`\neg s`$ | Simplificación en 3 |
+| 5 | $`\neg\;s`$ | Simplificación en 3 |
 | 6 | $`p \to q`$ | Silogismo disyuntivo en 1 y 5 |
 | 7 | $`r`$ | Modus ponens en 2 y 6 |
 | 8 | $`r \lor p`$ | Adición en 7 |
@@ -269,15 +269,15 @@ Partimos de las premisas y agregamos renglones hasta llegar a la conclusión. Lo
 | N.º | Proposición | Justificación |
 |:-:|:--|:--|
 | 1 | $`p \land q`$ | Premisa |
-| 2 | $`\neg \neg q \to r`$ | Premisa |
-| 3 | $`s \to \neg r`$ | Premisa |
-| 4 | $`\neg s \lor w \to t`$ | Premisa |
+| 2 | $`\neg\;\neg\;q \to r`$ | Premisa |
+| 3 | $`s \to \neg\;r`$ | Premisa |
+| 4 | $`\neg\;s \lor w \to t`$ | Premisa |
 | 5 | $`q`$ | Simplificación en 1 |
-| 6 | $`\neg \neg q`$ | Involución en 5 |
+| 6 | $`\neg\;\neg\;q`$ | Involución en 5 |
 | 7 | $`r`$ | Modus ponens en 2 y 6 |
-| 8 | $`\neg \neg r`$ | Involución en 7 |
-| 9 | $`\neg s`$ | Modus tollens en 3 y 8 |
-| 10 | $`\neg s \lor w`$ | Adición en 9 |
+| 8 | $`\neg\;\neg\;r`$ | Involución en 7 |
+| 9 | $`\neg\;s`$ | Modus tollens en 3 y 8 |
+| 10 | $`\neg\;s \lor w`$ | Adición en 9 |
 | 11 | $`t`$ | Modus ponens en 4 y 10 |
 | 12 | $`o \lor t`$ | Adición en 11 |
 
@@ -286,15 +286,15 @@ Partimos de las premisas y agregamos renglones hasta llegar a la conclusión. Lo
 | N.º | Proposición | Justificación |
 |:-:|:--|:--|
 | 1 | $`p \land q`$ | Premisa |
-| 2 | $`r \to \neg q`$ | Premisa |
+| 2 | $`r \to \neg\;q`$ | Premisa |
 | 3 | $`r \lor t`$ | Premisa |
-| 4 | $`\neg s \to \neg t`$ | Premisa |
+| 4 | $`\neg\;s \to \neg\;t`$ | Premisa |
 | 5 | $`q`$ | Simplificación en 1 |
-| 6 | $`\neg \neg q`$ | Involución en 5 |
-| 7 | $`\neg r`$ | Modus tollens en 2 y 6 |
+| 6 | $`\neg\;\neg\;q`$ | Involución en 5 |
+| 7 | $`\neg\;r`$ | Modus tollens en 2 y 6 |
 | 8 | $`t`$ | Silogismo disyuntivo en 3 y 7 |
-| 9 | $`\neg \neg t`$ | Involución en 8 |
-| 10 | $`\neg \neg s`$ | Modus tollens en 4 y 9 |
+| 9 | $`\neg\;\neg\;t`$ | Involución en 8 |
+| 10 | $`\neg\;\neg\;s`$ | Modus tollens en 4 y 9 |
 | 11 | $`s`$ | Involución en 10 |
 
 **h)**
@@ -302,13 +302,13 @@ Partimos de las premisas y agregamos renglones hasta llegar a la conclusión. Lo
 | N.º | Proposición | Justificación |
 |:-:|:--|:--|
 | 1 | $`h \land w`$ | Premisa |
-| 2 | $`\neg q \to \neg p`$ | Premisa |
-| 3 | $`\neg (r \lor t) \lor s`$ | Premisa |
+| 2 | $`\neg\;q \to \neg\;p`$ | Premisa |
+| 3 | $`\neg\;(r \lor t) \lor s`$ | Premisa |
 | 4 | $`(p \to q) \to r`$ | Premisa |
 | 5 | $`p \to q`$ | Contrarrecíproca en 2 |
 | 6 | $`r`$ | Modus ponens en 4 y 5 |
 | 7 | $`r \lor t`$ | Adición en 6 |
-| 8 | $`\neg \neg (r \lor t)`$ | Involución en 7 |
+| 8 | $`\neg\;\neg\;(r \lor t)`$ | Involución en 7 |
 | 9 | $`s`$ | Silogismo disyuntivo en 3 y 8 |
 | 10 | $`h`$ | Simplificación en 1 |
 | 11 | $`s \land h`$ | Conjunción en 9 y 10 |
@@ -320,11 +320,11 @@ Partimos de las premisas y agregamos renglones hasta llegar a la conclusión. Lo
 | 1 | $`q \leftrightarrow s`$ | Premisa |
 | 2 | $`p \lor t`$ | Premisa |
 | 3 | $`t \lor w \to h`$ | Premisa |
-| 4 | $`p \to \neg (q \to s)`$ | Premisa |
+| 4 | $`p \to \neg\;(q \to s)`$ | Premisa |
 | 5 | $`(q \to s) \land (s \to q)`$ | Bicondicional en 1 |
 | 6 | $`q \to s`$ | Simplificación en 5 |
-| 7 | $`\neg \neg (q \to s)`$ | Involución en 6 |
-| 8 | $`\neg p`$ | Modus tollens en 4 y 7 |
+| 7 | $`\neg\;\neg\;(q \to s)`$ | Involución en 6 |
+| 8 | $`\neg\;p`$ | Modus tollens en 4 y 7 |
 | 9 | $`t`$ | Silogismo disyuntivo en 2 y 8 |
 | 10 | $`t \lor w`$ | Adición en 9 |
 | 11 | $`h`$ | Modus ponens en 3 y 10 |
@@ -336,30 +336,30 @@ Partimos de las premisas y agregamos renglones hasta llegar a la conclusión. Lo
 |:-:|:--|:--|
 | 1 | $`p \to q`$ | Premisa |
 | 2 | $`q \to r`$ | Premisa |
-| 3 | $`s \to \neg r`$ | Premisa |
+| 3 | $`s \to \neg\;r`$ | Premisa |
 | 4 | $`p`$ | Premisa |
 | 5 | $`p \to r`$ | Silogismo hipotético en 1 y 2 |
 | 6 | $`r`$ | Modus ponens en 5 y 4 |
-| 7 | $`\neg \neg r`$ | Involución en 6 |
-| 8 | $`\neg s`$ | Modus tollens en 3 y 7 |
+| 7 | $`\neg\;\neg\;r`$ | Involución en 6 |
+| 8 | $`\neg\;s`$ | Modus tollens en 3 y 7 |
 
 **k)**
 
 | N.º | Proposición | Justificación |
 |:-:|:--|:--|
-| 1 | $`\neg p \lor q \to r`$ | Premisa |
+| 1 | $`\neg\;p \lor q \to r`$ | Premisa |
 | 2 | $`r \to s \lor t`$ | Premisa |
-| 3 | $`\neg s \land \neg u`$ | Premisa |
-| 4 | $`\neg u \to \neg t`$ | Premisa |
-| 5 | $`\neg s`$ | Simplificación en 3 |
-| 6 | $`\neg u`$ | Simplificación en 3 |
-| 7 | $`\neg t`$ | Modus ponens en 4 y 6 |
-| 8 | $`\neg s \land \neg t`$ | Conjunción en 5 y 7 |
-| 9 | $`\neg (s \lor t)`$ | De Morgan en 8 |
-| 10 | $`\neg r`$ | Modus tollens en 2 y 9 |
-| 11 | $`\neg (\neg p \lor q)`$ | Modus tollens en 1 y 10 |
-| 12 | $`\neg \neg p \land \neg q`$ | De Morgan en 11 |
-| 13 | $`\neg \neg p`$ | Simplificación en 12 |
+| 3 | $`\neg\;s \land \neg\;u`$ | Premisa |
+| 4 | $`\neg\;u \to \neg\;t`$ | Premisa |
+| 5 | $`\neg\;s`$ | Simplificación en 3 |
+| 6 | $`\neg\;u`$ | Simplificación en 3 |
+| 7 | $`\neg\;t`$ | Modus ponens en 4 y 6 |
+| 8 | $`\neg\;s \land \neg\;t`$ | Conjunción en 5 y 7 |
+| 9 | $`\neg\;(s \lor t)`$ | De Morgan en 8 |
+| 10 | $`\neg\;r`$ | Modus tollens en 2 y 9 |
+| 11 | $`\neg\;(\neg\;p \lor q)`$ | Modus tollens en 1 y 10 |
+| 12 | $`\neg\;\neg\;p \land \neg\;q`$ | De Morgan en 11 |
+| 13 | $`\neg\;\neg\;p`$ | Simplificación en 12 |
 | 14 | $`p`$ | Involución en 13 |
 
 En todos llegamos a la conclusión: **los once razonamientos son válidos.**
@@ -391,52 +391,52 @@ Pasá a símbolos y justificá con reglas de inferencia.
 |:-:|:--|:--|
 | 1 | $`p \land q \to r`$ | Premisa |
 | 2 | $`r \to s`$ | Premisa |
-| 3 | $`\neg s`$ | Premisa |
-| 4 | $`\neg r`$ | Modus tollens en 2 y 3 |
-| 5 | $`\neg (p \land q)`$ | Modus tollens en 1 y 4 |
-| 6 | $`\neg p \lor \neg q`$ | De Morgan en 5 |
+| 3 | $`\neg\;s`$ | Premisa |
+| 4 | $`\neg\;r`$ | Modus tollens en 2 y 3 |
+| 5 | $`\neg\;(p \land q)`$ | Modus tollens en 1 y 4 |
+| 6 | $`\neg\;p \lor \neg\;q`$ | De Morgan en 5 |
 
 **b)** p: «consiguió la bibliografía»; q: «alcanzó a leerla»; r: «se presenta al examen».
 
 | N.º | Proposición | Justificación |
 |:-:|:--|:--|
 | 1 | $`p \lor q \to r`$ | Premisa |
-| 2 | $`\neg r`$ | Premisa |
-| 3 | $`\neg (p \lor q)`$ | Modus tollens en 1 y 2 |
-| 4 | $`\neg p \land \neg q`$ | De Morgan en 3 |
-| 5 | $`\neg p`$ | Simplificación en 4 |
+| 2 | $`\neg\;r`$ | Premisa |
+| 3 | $`\neg\;(p \lor q)`$ | Modus tollens en 1 y 2 |
+| 4 | $`\neg\;p \land \neg\;q`$ | De Morgan en 3 |
+| 5 | $`\neg\;p`$ | Simplificación en 4 |
 
 **c)** p: «pasa la primera prueba»; q: «gana un premio»; r: «pasa a la ronda final».
 
 | N.º | Proposición | Justificación |
 |:-:|:--|:--|
 | 1 | $`p \to q \lor r`$ | Premisa |
-| 2 | $`p \land \neg q`$ | Premisa |
+| 2 | $`p \land \neg\;q`$ | Premisa |
 | 3 | $`p`$ | Simplificación en 2 |
 | 4 | $`q \lor r`$ | Modus ponens en 1 y 3 |
-| 5 | $`\neg q`$ | Simplificación en 2 |
+| 5 | $`\neg\;q`$ | Simplificación en 2 |
 | 6 | $`r`$ | Silogismo disyuntivo en 4 y 5 |
 
 **d)** p: «granizó»; q: «llovió torrencialmente».
 
 | N.º | Proposición | Justificación |
 |:-:|:--|:--|
-| 1 | $`\neg (p \land q)`$ | Premisa |
+| 1 | $`\neg\;(p \land q)`$ | Premisa |
 | 2 | $`p`$ | Premisa |
-| 3 | $`\neg p \lor \neg q`$ | De Morgan en 1 |
-| 4 | $`\neg \neg p`$ | Involución en 2 |
-| 5 | $`\neg q`$ | Silogismo disyuntivo en 3 y 4 |
+| 3 | $`\neg\;p \lor \neg\;q`$ | De Morgan en 1 |
+| 4 | $`\neg\;\neg\;p`$ | Involución en 2 |
+| 5 | $`\neg\;q`$ | Silogismo disyuntivo en 3 y 4 |
 
 **e)** p: «voy al cine»; q: «estudio»; r: «limpio mi cuarto».
 
 | N.º | Proposición | Justificación |
 |:-:|:--|:--|
-| 1 | $`p \to \neg q`$ | Premisa |
+| 1 | $`p \to \neg\;q`$ | Premisa |
 | 2 | $`q \lor r`$ | Premisa |
-| 3 | $`\neg r`$ | Premisa |
+| 3 | $`\neg\;r`$ | Premisa |
 | 4 | $`q`$ | Silogismo disyuntivo en 2 y 3 |
-| 5 | $`\neg \neg q`$ | Involución en 4 |
-| 6 | $`\neg p`$ | Modus tollens en 1 y 5 |
+| 5 | $`\neg\;\neg\;q`$ | Involución en 4 |
+| 6 | $`\neg\;p`$ | Modus tollens en 1 y 5 |
 
 **Los cinco razonamientos son válidos.**
 
@@ -457,14 +457,14 @@ $`q`$<br>
 **b)**
 
 $`p \to q`$<br>
-$`\neg p`$<br>
+$`\neg\;p`$<br>
 **∴** $`q`$
 
 **c)**
 
 $`p \lor q`$<br>
 $`p`$<br>
-**∴** $`\neg q`$
+**∴** $`\neg\;q`$
 
 <details>
 <summary><b>Ver solución</b></summary>
@@ -479,7 +479,7 @@ p: «10 es múltiplo de 4» (F); q: «10 es par» (V).
 - 10 es par: **V**.
 - Conclusión, 10 es múltiplo de 4: **F**.
 
-**b)** La conclusión q tiene que ser F. La premisa $`\neg p`$ es V, así que p es F. Con eso $`p \to q`$ es V.
+**b)** La conclusión q tiene que ser F. La premisa $`\neg\;p`$ es V, así que p es F. Con eso $`p \to q`$ es V.
 
 p: «7 es múltiplo de 4» (F); q: «7 es par» (F).
 
@@ -487,7 +487,7 @@ p: «7 es múltiplo de 4» (F); q: «7 es par» (F).
 - 7 no es múltiplo de 4: **V**.
 - Conclusión, 7 es par: **F**.
 
-**c)** La conclusión $`\neg q`$ tiene que ser F, así que q es V. La premisa p también es V.
+**c)** La conclusión $`\neg\;q`$ tiene que ser F, así que q es V. La premisa p también es V.
 
 p: «6 es par» (V); q: «6 es múltiplo de 3» (V).
 
