@@ -66,12 +66,15 @@ def _escribir(f, signos, no, abre, cierra):
     return e(f, None)
 
 
-def uni(f): return _escribir(arbol(f), UNI, '¬', '([', ')]')
+NO = r'{\sim}'      # las llaves evitan que quede separado como si fuera una relación
+
+
+def uni(f): return _escribir(arbol(f), UNI, '∼', '([', ')]')
 
 
 def tex(f, ancho=17):
     """Fórmula para GitHub. Las largas se parten en el conectivo principal, para el celular."""
-    f = arbol(f); t = _escribir(f, TEX, r'\neg ', '([', ')]')
+    f = arbol(f); t = _escribir(f, TEX, NO, '([', ')]')
     if len(re.sub(r'\s', '', uni(f))) > ancho and f[0] in TEX:
         ps = []
         for k, x in enumerate(f[1:]):
@@ -82,7 +85,7 @@ def tex(f, ancho=17):
 
 def tex_suelto(x, padre):
     marco = (padre, x, 'z')
-    return _escribir(marco, TEX, r'\neg ', '([', ')]').rsplit(f' {TEX[padre]} z', 1)[0]
+    return _escribir(marco, TEX, NO, '([', ')]').rsplit(f' {TEX[padre]} z', 1)[0]
 
 
 def F(t):
@@ -112,7 +115,7 @@ def tabla(*fs):
     destacadas = [arbol(f) for f in fs]
     cols.sort(key=lambda c: c in destacadas)
     L = letras(*fs)
-    filas = ['| ' + ' | '.join([f'$`{x}`$' for x in L] + [f"$`{_escribir(c, TEX, chr(92) + 'neg ', '([', ')]')}`$" for c in cols]) + ' |',
+    filas = ['| ' + ' | '.join([f'$`{x}`$' for x in L] + [f"$`{_escribir(c, TEX, NO, '([', ')]')}`$" for c in cols]) + ' |',
              '|' + ':-:|' * (len(L) + len(cols))]
     for v in casos(*fs):
         filas.append('| ' + ' | '.join(['V' if v[x] else 'F' for x in L]

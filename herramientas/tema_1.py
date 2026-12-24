@@ -22,9 +22,9 @@ sec('Lo que hay que saber', '''Una **proposición** es una oración que afirma a
 | {p>q} | si p, entonces q | siempre, salvo que p sea V y q sea F |
 | {p=q} | p si y solo si q | si las dos tienen el mismo valor |
 
-La guía escribe la negación con ∼ y la implicación con ⇒. Acá usamos ¬ y →, como en el apunte: significan lo mismo.
+La negación se escribe con ∼, como en la guía; en otros textos aparece como ¬. La implicación va con →, que en la guía es ⇒. Significan lo mismo.
 
-**Orden:** primero ¬, después ∧ y ∨, después →, y al final ↔.
+**Orden:** primero ∼, después ∧ y ∨, después →, y al final ↔.
 
 **Tautología:** da siempre V. **Contradicción o falacia:** da siempre F. **Contingencia:** a veces V y a veces F.
 
@@ -231,7 +231,7 @@ ex('1.10', 'Demostrá estas equivalencias. (Los incisos llevan las letras de la 
 
 s11 = {
     'a': ('~(~p|~q)', [('~~p&~~q', 'De Morgan'), ('p&q', 'involución')]),
-    'b': ('~(p|q)|(~p&q)', [('(~p&~q)|(~p&q)', 'De Morgan'), ('~p&(~q|q)', 'distributiva, sacando factor común ¬p'), ('~p&T', 'negación'), ('~p', 'identidad')]),
+    'b': ('~(p|q)|(~p&q)', [('(~p&~q)|(~p&q)', 'De Morgan'), ('~p&(~q|q)', 'distributiva, sacando factor común ∼p'), ('~p&T', 'negación'), ('~p', 'identidad')]),
     'c': ('(p&~q)|(~p&q)|(~p&~q)', [('(p&~q)|(~p&(q|~q))', 'distributiva'), ('(p&~q)|~p', 'negación e identidad'),
           ('(p|~p)&(~q|~p)', 'distributiva'), ('~q|~p', 'negación e identidad'), ('~p|~q', 'conmutativa')]),
     'd': ('((~p>q)&r)|(q&r)|~(~p|~r)', [('((p|q)&r)|(q&r)|(p&r)', 'condicional, De Morgan e involución'), ('((p|q)|q|p)&r', 'distributiva'), ('(p|q)&r', 'asociativa, conmutativa e idempotencia')]),
@@ -247,7 +247,7 @@ ex('1.11', 'Simplificá con leyes lógicas, indicá qué ley usás en cada paso 
    + '\n\n'.join(f'**{k})** {cadena(x[0], *x[1])}\n\n**Resultado:** {{{x[1][-1][0]}}}. {cierre[k]}'.rstrip() + f'\n\n{red(x[1][-1][0], "11-" + k)}' for k, x in s11.items()))
 
 c12 = {
-    'a': ('(p&~q)|((p|r)&q)', 'Arriba hay p y ¬q en serie. Abajo, p y r en paralelo, y todo eso en serie con q.',
+    'a': ('(p&~q)|((p|r)&q)', 'Arriba hay p y ∼q en serie. Abajo, p y r en paralelo, y todo eso en serie con q.',
           [('(p&~q)|(p&q)|(r&q)', 'distributiva'), ('(p&(~q|q))|(r&q)', 'distributiva, sacando factor común p'), ('p|(r&q)', 'negación e identidad'), ('p|(q&r)', 'conmutativa')]),
     'b': ('(p&q)|(p&~q)|(~p&~q)', 'Son tres ramas en paralelo, cada una con dos interruptores en serie.',
           [('(p&(q|~q))|(~p&~q)', 'distributiva'), ('p|(~p&~q)', 'negación e identidad'), ('(p|~p)&(p|~q)', 'distributiva'), ('p|~q', 'negación e identidad')]),
